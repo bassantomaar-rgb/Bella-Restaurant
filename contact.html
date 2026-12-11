@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BELLA | Contact Us</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <h1 class="logo">BELLA.</h1>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="reservation.html">Reservation</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="contact-section">
+
+        <div class="contact-heading">
+            <p class="subtitle">GET IN TOUCH</p>
+            <h2>Contact Us</h2>
+            <p>We would love to hear from you!</p>
+        </div>
+
+        <div class="contact-container">
+
+            <div class="contact-info">
+                <h3>Visit BELLA</h3>
+                <p>📍 Address: 123 Italian Street, Cairo, Egypt</p>
+                <p>📞 Phone: +20 100 123 4567</p>
+                <p>✉ Email: bella.restaurant@gmail.com</p>
+                <p>🕒 Opening Hours: 12:00 PM - 12:00 AM</p>
+            </div>
+
+            <form id="contactForm">
+
+                <div class="form-group">
+                    <label for="contactName">Your Name</label>
+                    <input type="text" id="contactName" placeholder="Enter your name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="contactEmail">Your Email</label>
+                    <input type="email" id="contactEmail" placeholder="Enter your email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="subject">Subject</label>
+                    <input type="text" id="subject" placeholder="Enter subject" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="contactMessage">Message</label>
+                    <textarea id="contactMessage" placeholder="Write your message..." required></textarea>
+                </div>
+
+                <button type="submit" class="btn contact-btn">Send Message</button>
+
+                <p id="contactResponse"></p>
+
+            </form>
+
+        </div>
+
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
